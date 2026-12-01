@@ -541,6 +541,8 @@ Bot Management
 Box Drive
 Box Tools
 Braintree SDK
+Brave Browser Desktop
+Brave websites
 Broken Link
 Browser Isolation
 BuddyPress Core
@@ -1829,6 +1831,8 @@ com.boozt
 com.boozt.app
 com.boozt.booztlet
 com.booztlet
+com.brave.browser
+com.brave.ios.browser
 com.bumble.app
 com.bumblebff.app
 com.bykea.pk
@@ -2315,7 +2319,6 @@ docuflow.stg.inspectorio.com
 doordash.DoorDashConsumer
 doppler
 doppler.team
-download.krisp.ai
 download.nextcloud.com
 downloads-global.3cx.com
 downloads.varonis.com
@@ -2668,7 +2671,6 @@ https://accounts.hytale.com/login
 https://accounts.lastpass.com
 https://accounts.opera.com
 https://accounts.welcomesoftware.com/
-https://acorns.com/
 https://addons.mozilla.org/en-US/firefox/addon/pinterest/
 https://admin.atlassian.com/
 https://admin.atlassian.com/atlassian-guard
@@ -2825,7 +2827,6 @@ https://apps.apple.com/sg/app/syfe-stay-invested/id1497156434
 https://apps.apple.com/tt/app/blofin/id1616804346
 https://apps.apple.com/us/app/%E5%B1%A5%E6%AD%B4%E6%9B%B8%E4%BD%9C%E6%88%90-%E3%82%A4%E3%83%B3%E3%83%87%E3%82%A3%E3%83%BC%E3%83%89/id1484451230
 https://apps.apple.com/us/app/3cx/id992045982
-https://apps.apple.com/us/app/acorns-invest-spare-change/id883324671
 https://apps.apple.com/us/app/asana-mobile/id489969512
 https://apps.apple.com/us/app/auth0-guardian/id1093447833
 https://apps.apple.com/us/app/backblaze/id628638330
@@ -3435,7 +3436,6 @@ https://gitlab.com/gitlab-org/gitlab-vscode-extension
 https://go.elementor.com/
 https://gov.bugcrowd.net
 https://gpt.lime.bike
-https://graphql.acorns.com
 https://graphql.seek.com
 https://guest.usaa.com/
 https://gwapi.tripadvisor.com
@@ -4404,7 +4404,6 @@ https://play.google.com/store/apps/details?id=au.com.realestate.app
 https://play.google.com/store/apps/details?id=au.com.seek&hl=en_AU&gl=US
 https://play.google.com/store/apps/details?id=br.com.brainweb.ifood&hl=pt_BR
 https://play.google.com/store/apps/details?id=br.com.movilepay.banking.application&hl=pt_BR
-https://play.google.com/store/apps/details?id=com.acorns.android&hl=en_US&gl=US
 https://play.google.com/store/apps/details?id=com.asana.app&hl=en
 https://play.google.com/store/apps/details?id=com.aswat.carrefouruae
 https://play.google.com/store/apps/details?id=com.atlassian.android.confluence.core&hl=en_US&gl=US
@@ -4946,7 +4945,6 @@ https://www.pacsun.me/
 https://www.partycasino.com
 https://www.partypoker.com
 https://www.pexels.com/
-https://www.pixpay.fr/
 https://www.planethoster.com
 https://www.premogiftcards.com/
 https://www.priceline.com/pwd/v0/pcln-graphql/
@@ -6132,7 +6130,6 @@ teaminquiry.nba.com
 teammate.indriver.io
 teamofficelist.nba.com
 teamportal.nba.com
-teams.krisp.ai
 teamvideo.nba.com
 telemetry.stytch.com
 teleport.fareharbor.engineering
@@ -6212,7 +6209,6 @@ university.marriott.com
 unreal-agents.8x8pilot.com
 updates.forescout.com
 updates.nextcloud.com
-upld.krisp.ai
 upload.box.com
 upsell.hyatt.com
 url-checker.indrive.com

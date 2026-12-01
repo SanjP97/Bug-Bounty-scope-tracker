@@ -1873,15 +1873,12 @@ account.krisp.ai
 analytics.krisp.ai
 api.krisp.ai
 app.krisp.ai
-download.krisp.ai
 help-jp.krisp.ai
 help.krisp.ai
 https://download.krisp.ai/mac
 https://download.krisp.ai/win
 krisp.ai
 resources.krisp.ai
-teams.krisp.ai
-upld.krisp.ai
 Whatnot: Shop, Sell, Connect
 api.whatnot.com
 auction-service.whatnot.com
@@ -3457,6 +3454,10 @@ www.semrush.com
 com.quora.android
 com.quora.app.mobile
 http://poe.com
+Brave Browser Desktop
+Brave websites
+com.brave.browser
+com.brave.ios.browser
 Burp Collaborator
 Burp Suite DAST
 Burp Suite Pro/Community
