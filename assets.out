@@ -1,6 +1,7 @@
 	 speedtest-eastburwood.optusnet.com.au
  203.13.125.32/27
  Finicity Connect
+ Other Urban Company properties and passive findings on non-production hosts
  UniFi OS Server
  com.citymapper.app.release
  mix.monash.edu 
@@ -515,16 +516,13 @@ Arlo Ultra 2
 Arlo Wire-Free Outdoor Siren (Home Security System)
 Arlo Wired Floodlight
 Arlo Wireless Video Doorbell
-Aruba AirWave AMP
-Aruba InstantOn Switches
-Aruba User Experience Insight Sensors
-ArubaOS-CX Switches
 Atlas Charts
 Atlas Data Federation
 Atlas IAM
 Atlas Infinite
 Atlas Payments/Billing
 Backend endpoint: bug-bounty-be.glean.com
+Basecamp.app
 Beeper
 BigQuery
 Binance Desktop Application
@@ -543,6 +541,8 @@ Bot Management
 Box Drive
 Box Tools
 Braintree SDK
+Brave Browser Desktop
+Brave websites
 Broken Link
 Browser Isolation
 BuddyPress Core
@@ -751,21 +751,8 @@ Grok Bot Desktop
 Grok Build Desktop
 Gutenberg
 H5G/Agency
-HPE Aruba Networking Central - New UI (see Scope Details)
-HPE Aruba Networking ClearPass Policy Manager
-HPE Aruba Networking EdgeConnect SD-WAN Orchestrator
-HPE Aruba Networking Fabric Composer
-HPE Aruba Networking NetEdit
-HPE Aruba Networking Private 5G
-HPE Aruba Networking SSE
-HPE Aruba Networking VIA
-HPE Aruba Networking Wireless - AOS-10.4 Access Points (AP)
-HPE Aruba Networking Wireless - AOS-10.4 Gateways (GW)
-HPE Aruba Networking Wireless - AOS-10.7 and above Access Points (AP)
-HPE Aruba Networking Wireless - AOS-10.7 and above Gateways (GW)
-HPE Aruba Networking Wireless - AOS-8 Controllers
-HPE Aruba Networking Wireless - AOS-8 Instant AP (IAP)
-HPE Networking Instant On APs and supporting backend infrastructure
+HEY.app
+HEY.exe
 HYPR Workforce Access.app
 Harmony Remote Software
 Harmony Remotes
@@ -888,7 +875,6 @@ MongoDB Atlas
 MongoDB Atlas Agent Engine 
 MongoDB Atlas Agent Engine CLI and First Party Libraries
 MongoDB Connectors
-MongoDB IntelliJ Plugin
 MongoDB MCP Server
 MongoDB Owned GitHub Repositories
 MongoDB Partner Integrations
@@ -901,6 +887,7 @@ NARZO 80 Pro 5G
 NARZO 80x 5G
 Naasapi.optus.com.au
 Narzo 80 lite 5G
+Native: Urban Company smart appliances (smart locks, RO water purifiers, smart ACs)
 Neon-supported extensions
 NetScaler AAA
 NetScaler ADC
@@ -1454,11 +1441,13 @@ api2.grofers.com
 apigw.foliofn.com
 apix.vodafone.om
 app-insiders.marriott.com
+app.basecamp.com
 app.box.com
 app.circle.com
 app.deriv.com
 app.faraday.ai
 app.files.com
+app.fizzy.do
 app.frontapp.com
 app.geneva-staging.chat
 app.geneva-staging.com
@@ -1564,6 +1553,7 @@ balance-api.eu-east-1.indriverapp.com
 ballistic.com
 ballistic.com.br
 bankaccountdata.gocardless.com
+basecamp-setup.exe
 bbPress Core
 bc-cf.latam-co.saea1.aws.indriverapp.com
 bc-gw-cf.latam-pe.saea1.aws.indriverapp.com
@@ -1844,6 +1834,9 @@ com.authy
 com.authy.authy
 com.badoo.mobile
 com.badoo.twa
+com.basecamp.bc3
+com.basecamp.bc3-ios
+com.basecamp.hey
 com.bigblueparrot.pokerfriends
 com.bitstrips.imoji
 com.blinkit.bistro
@@ -1851,6 +1844,8 @@ com.boozt
 com.boozt.app
 com.boozt.booztlet
 com.booztlet
+com.brave.browser
+com.brave.ios.browser
 com.bumble.app
 com.bumblebff.app
 com.bykea.pk
@@ -1911,6 +1906,7 @@ com.gs.pwmdigital.external.android
 com.gsn.android.casino
 com.gsn.android.tripeaks
 com.gsn.grandcasino
+com.hey.app.ios
 com.heytap.book
 com.heytap.browser
 com.heytap.cloud
@@ -1959,7 +1955,6 @@ com.localqueen
 com.logitech.circle
 com.logitech.logue
 com.logitech.ueboom
-com.luxuryretreats.ios
 com.lyst.lystapp
 com.magisto
 com.marcus.android
@@ -2396,6 +2391,7 @@ esupplier.marriott.com
 eu.cloud.com
 eu.remix.com
 eu1.badoo.com
+eudi-hub.gov.de
 eufyMake E1
 eufyMake Studio(2D UV)
 events.launchdarkly.com
@@ -2590,6 +2586,7 @@ help.ui.com
 help.uisp.com
 helpcenter-tw.coupangcorp.com
 helpseller.tw.coupangcorp.com
+hey-mail
 hilton.com
 hilton.io
 hiltonbusinessonline.com
@@ -3287,6 +3284,9 @@ https://github.com/auth0/lock
 https://github.com/auth0/nextjs-auth0
 https://github.com/auth0/react-native-auth0
 https://github.com/backstage/backstage
+https://github.com/basecamp/once-campfire
+https://github.com/basecamp/trix
+https://github.com/basecamp/writebook
 https://github.com/better-auth/better-auth
 https://github.com/circlefin/aptos-cctp
 https://github.com/circlefin/arc-node
@@ -5287,6 +5287,7 @@ landing.ryadom.kz
 lark-frontier.byteoversea.com
 larksuite.com
 launch.playcanvas.com
+launchpad.37signals.com
 lawmanager.marriott.com
 legal-api.corporatetools.com
 legal-portal.corporatetools.com
@@ -5710,6 +5711,7 @@ partner.steampowered.com
 partner.swiftfinancial.com
 partner.temu.com
 partner.tiktokshop.com
+partner.urbancompany.com
 partners.deriv.com
 partners.shopify.com
 partners.tw.coupang.com
@@ -6459,6 +6461,7 @@ workflows-livechat.corporatetools.com
 workflows-qa.corporatetools.com
 workflows.corporatetools.com
 workflows.semrush.com
+world.hey.com
 world.hyatt.com
 world.org
 worldcoin.org
