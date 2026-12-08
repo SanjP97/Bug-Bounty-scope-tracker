@@ -1815,6 +1815,7 @@ api.neon.opera.com/neon/pub
 api.neon.opera.com/neon/store
 api.neon.opera.com/pub
 api.netlify.com
+api.omise.co
 api.ort-one-pingone.com
 api.passkeys.network
 api.paybox.sh
@@ -2852,6 +2853,7 @@ dashboard.algolia.com
 dashboard.doppler.com
 dashboard.magic.link
 dashboard.mergify.com
+dashboard.omise.co
 dashboard.plaid.com
 dashboard.privy.io
 dashboard.qa.ai.8x8.com
@@ -7372,6 +7374,7 @@ ocijlbex1prd.marriott.com
 official-dev.nba.com
 official-qa.nba.com
 official.nba.com
+offsite.omise.co
 og.com
 oklahomacity-dev.gleague.nba.com
 oklahomacity-qa.gleague.nba.com
@@ -8180,6 +8183,7 @@ valley-qa.gleague.nba.com
 valley.gleague.nba.com
 vap.8x8.com
 vasdemos.visa.com
+vault.omise.co
 vault2.faraday.ai
 vcc-ce.8x8.com
 vdam.visa.com
@@ -8518,8 +8522,10 @@ www.mundi.com.br
 www.mz.visa.com
 www.nba.com
 www.netflix.com
+www.omise.co
 www.onlineaccount.net
 www.onthewaterfrontfestival.com
+www.opn.ooo
 www.orbitz.com
 www.pangleglobal.com
 www.pixiv.net
