@@ -1506,6 +1506,7 @@ assistants.twilio.com
 ath-cf.euce1.indriverapp.com
 ath-gw-cf.euce1.indriverapp.com
 ath-gw-scf.euce1.indriverapp.com
+atmlocatoradmin.visaonline.com
 ats.corporatetools.com
 auction-service.whatnot.com
 auroratechaward.com
@@ -2425,6 +2426,7 @@ fe-gw-scf.sa.apse1.aws.indriverapp.com
 feed-web.coupang.com
 feed-web.tw.coupang.com
 feedback.logitech.com
+feeschedule.visaonline.com
 fetlife.com
 fetlifemail.com
 fever-dev.wnba.com
@@ -2616,7 +2618,6 @@ http://api.koho.ca/1.0
 http://api.koho.ca/partner
 http://app.scaleft.com/
 http://apps.connect.monash.edu/
-http://arcanitegames.ca/
 http://artists.soundcloud.com/
 http://auth.ripio.com
 http://backend-api.devicecloud.production.forescoutcloud.net/api/v1/settings
@@ -2643,6 +2644,7 @@ http://falcon-bug-bounty-flag-pgsql-dev-sandbox.e.aivencloud.com/
 http://github.com/circlefin/noble-cctp
 http://github.com/cloudflare
 http://greenchannel.payoneer.com.cn/gcportal
+http://hytale.dev
 http://ibotta.com
 http://ibt-test.six-group.com
 http://itunes.apple.com/us/app/ibotta/id559887125
@@ -5164,10 +5166,6 @@ id=com.zhixin.controller
 idc-cf.cis.euce1.aws.indriverapp.com
 idc-gw-cf.cis.euce1.aws.indriverapp.com
 identi.robinhood.com
-identity-dev.nba.com
-identity-ng.nba.com
-identity-ping.nba.com
-identity-qa.nba.com
 identity-server-dev.nba.com
 identity-server-ping-dev.nba.com
 identity-server-ping-qa.nba.com
@@ -5176,10 +5174,7 @@ identity-server-ping.nba.com
 identity-server-qa.nba.com
 identity-server-uat.nba.com
 identity-server.nba.com
-identity-uat.nba.com
 identity.clearme.com
-identity.nba.com
-identity.wnba.com
 identity.yoti.com
 idp-cf.euce1.indriverapp.com
 idp-gw-cf.latam-mx.usea1.aws.indriverapp.com
@@ -5197,6 +5192,7 @@ inc-gw-scf.sa.apse1.aws.indriverapp.com
 inclusion-dev.nba.com
 inclusion-qa.nba.com
 inclusion.nba.com
+indiairf.visaonline.com
 indiaontrack.nba.com
 indicative-pricing.taxi.booking.com
 indrive.com
@@ -6373,6 +6369,7 @@ videorulebook-qa.nba.com
 videorulebook.nba.com
 vimeo.magisto.com
 vimeopro.com
+virpcm.visaonline.com
 visa.co.za
 visa.com.au
 visa.com.jm

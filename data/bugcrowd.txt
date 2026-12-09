@@ -863,7 +863,7 @@ https://store.hytale.com/
 https://hytale.com/
 3rd Party Integrations (Hytale-side issues only)
 https://hytale.dev/
-http://arcanitegames.ca/
+http://hytale.dev
 https://chrome.google.com/webstore/detail/ibotta-browser-extension/mfaedmjlefifhnhpgipjjiiekchaimpk?hl=en-US
 http://market.android.com/details?id=com.ibotta.android
 http://itunes.apple.com/us/app/ibotta/id559887125
