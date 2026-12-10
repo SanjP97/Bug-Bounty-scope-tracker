@@ -1500,6 +1500,7 @@ askpeopleteam.visa.com
 assets.airbnb.com
 assets.hyatt.com
 assets.koho.ca
+assets.mudwater.bayc.com
 assets.spotify.com
 assets.tumblr.com
 assistants.twilio.com
@@ -2506,27 +2507,6 @@ github.com/binary-com
 github.com/deriv-com
 github.com/kubernetes-csi
 github.com/kubernetes-retired
-github.com/segmentio
-github.com/sendgrid
-github.com/stytchauth/is-agent
-github.com/stytchauth/stytch-android
-github.com/stytchauth/stytch-browser
-github.com/stytchauth/stytch-dotnet
-github.com/stytchauth/stytch-go
-github.com/stytchauth/stytch-ios
-github.com/stytchauth/stytch-ios-dfp
-github.com/stytchauth/stytch-java
-github.com/stytchauth/stytch-management-go
-github.com/stytchauth/stytch-management-python
-github.com/stytchauth/stytch-mobile
-github.com/stytchauth/stytch-node
-github.com/stytchauth/stytch-php
-github.com/stytchauth/stytch-python
-github.com/stytchauth/stytch-ruby
-github.com/stytchauth/stytch-rust
-github.com/stytchauth/terraform-provider-stytch
-github.com/twilio
-github.com/twilio-labs
 gitlab.com
 gldatacenter.nba.com
 gleague-dev.nba.com
@@ -2992,6 +2972,7 @@ https://blofin.com
 https://blog.bitpanda.com/en
 https://blog.etsy.com
 https://blog.lastpass.com
+https://blog.myfitnesspal.com
 https://blog.thefork.com/
 https://blog.verisign.com
 https://bolt.eu/
@@ -3216,6 +3197,7 @@ https://esp-srvonly-integ.uidapi.com
 https://etherscan.io/address/0x00005EA00Ac477B1030CE78506496e8C2dE24bf5
 https://etherscan.io/address/0x0000a26b00c1F0DF003000390027140000fAa719
 https://etherscan.io/address/0x0DC4F92879B7670e5f4e4e6e3c801D229129D90D
+https://etherscan.io/address/0x1be98ff2d1fb66abcb9809c6dc90dede1f97eec8
 https://etherscan.io/address/0x337E7456B420bD3481e7FA61fA9850343d610d34
 https://etherscan.io/address/0x46167cB034feC6ceC46CaeD4f61281f5Aa0Eb0e6
 https://etherscan.io/address/0x465e642387d3d73a57CDc1368fFA53A800bA5D47
@@ -4297,6 +4279,8 @@ https://mcp-staging.getmoneytree.com/
 https://mcp.atlassian.com
 https://mcp.opensea.io/mcp
 https://mcp.recordedfuture.com
+https://mcp.upwork.com/mcp
+https://mcp.upwork.com/register
 https://mcs.arlo.com
 https://mediaflows.cloudinary.com/
 https://mein.wien.gv.at/
@@ -4350,6 +4334,7 @@ https://net.geo.opera.com
 https://new-food.bolt.eu
 https://newrelic.com/
 https://newrelic.com/blog
+https://news.myfitnesspal.com
 https://news.vinted.com
 https://next.flatmates.com.au
 https://nice.wfmusaa.com
@@ -4667,7 +4652,9 @@ https://snc.underarmour.com/
 https://snctest-c.underarmour.com/
 https://snctest-s.underarmour.com/
 https://solscan.io/account/B2RFzpckwjtHXHMrPMKarg6Cj6xkSdT6mru4gJiJE87L
+https://solscan.io/account/EqZsuigVt4YweyZSHA3Li5FncMjy5g9UTvHsugVkRTUc
 https://solscan.io/account/GWvQinGBRa7ZUzhXY23MrLjdsx3KfRGxH8yXURBwrz1R
+https://solscan.io/account/bjZijVLWbQe315tf7q1dNbNx7JxEw4jyPpC3EQjMeSD
 https://solscan.io/account/sxzuA7TuRvjVbrXkJUgrYq2hfjVf3RFd8WFaSxt2rYm
 https://song.link
 https://songlink.io
@@ -4780,6 +4767,7 @@ https://unihub.monash.edu/
 https://unity.com/download
 https://unity3d.com/get-unity/download/archive
 https://updates.arlo.com
+https://upwork.com/api/v3/oauth2/token
 https://us.eufy.com/products/e8213181
 https://us.eufy.com/products/t8410121
 https://us.eufy.com/products/t88511d1
@@ -5492,6 +5480,8 @@ msg-gw-cf.euce1.indriverapp.com
 msg-gw-scf.euce1.indriverapp.com
 msg.playcanvas.com
 mta-sts.wearehackerone.com
+mudwater.bayc.com
+mudwater.game
 mus1.badoo.com
 my.account.sony.com
 my.clearme.com
