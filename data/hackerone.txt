@@ -1965,7 +1965,6 @@ com.newegg.app
 https://secure.newegg.com
 pmtcards.newegg.com
 secure.newegg.ca
-www.sellingpilot.com
 Other
 account.krisp.ai
 analytics.krisp.ai
@@ -2984,6 +2983,7 @@ device.marriott.com
 editionhotels.com
 eidhelp.marriott.com
 esupplier.marriott.com
+glpp.marriott.com
 help.marriott.com
 homes-and-villas.marriott.com
 hotshoppeservices.com
@@ -3558,10 +3558,6 @@ www.semrush.com
 com.quora.android
 com.quora.app.mobile
 http://poe.com
-Brave Browser Desktop
-Brave websites
-com.brave.browser
-com.brave.ios.browser
 Burp Collaborator
 Burp Suite DAST
 Burp Suite Pro/Community

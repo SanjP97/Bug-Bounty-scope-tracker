@@ -541,8 +541,6 @@ Bot Management
 Box Drive
 Box Tools
 Braintree SDK
-Brave Browser Desktop
-Brave websites
 Broken Link
 Browser Isolation
 BuddyPress Core
@@ -1849,8 +1847,6 @@ com.boozt
 com.boozt.app
 com.boozt.booztlet
 com.booztlet
-com.brave.browser
-com.brave.ios.browser
 com.bumble.app
 com.bumblebff.app
 com.bykea.pk
@@ -2518,6 +2514,7 @@ global-api.citymapper.com
 globalstores-dev.nba.com
 globalstores-qa.nba.com
 globalstores.nba.com
+glpp.marriott.com
 gms-prev.nba.com
 gms.nba.com
 gnocchi-www.buffalo-ggn.net
@@ -6623,7 +6620,6 @@ www.rockstargames.com
 www.royalarena.dk
 www.s-pankki.fi
 www.sa.dyson.com
-www.sellingpilot.com
 www.semrush.com
 www.six-group.com
 www.soundon.global
