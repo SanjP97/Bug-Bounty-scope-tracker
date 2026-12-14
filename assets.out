@@ -658,7 +658,6 @@ EOS C# SDK
 Echo Family Devices
 EdgeMAX
 Elastic Credentials
-Enjin Blockchain
 Eno® Browser Extension
 Enterprise Audio/Video
 Enterprise Edition Products and Tools
@@ -1311,7 +1310,6 @@ api-gateway.polygon.technology
 api-gw-scf.sa.apse1.aws.indriverapp.com
 api-partner.spotify.com
 api-polygon-tokens.polygon.technology/
-api-sandbox.gocardless.com
 api-staging.airtable.com
 api-uat-bugbounty.nonprod.syfe.com
 api.23andme.com
@@ -1526,7 +1524,6 @@ auth.privy.io
 auth.remitly.com
 auth.skypicker.com
 auth0.com	
-auth0.gocardless.com
 auth0.net
 authentication.clearme.com
 authentication.wolt.com
@@ -1550,7 +1547,6 @@ balance-api-front.eu-east-1.indriverapp.com
 balance-api.eu-east-1.indriverapp.com
 ballistic.com
 ballistic.com.br
-bankaccountdata.gocardless.com
 basecamp-setup.exe
 bbPress Core
 bc-cf.latam-co.saea1.aws.indriverapp.com
@@ -1866,7 +1862,6 @@ com.dolap.android
 com.dyson.mobile.android
 com.eero.android
 com.einnovation.temu
-com.enjin.mobile.wallet
 com.evernote
 com.exness.android.pa
 com.fanduel.android.self
@@ -2124,7 +2119,6 @@ con-troll.epik.com
 concierge.clearme.com
 config.cic-bug-bounty.auth0app.com
 confluence.hyattdev.com
-connect-sandbox.gocardless.com
 connect.8x8.com
 connect.secure.wellsfargo.com
 connectedapps.dev
@@ -2332,7 +2326,6 @@ doaction.org
 docs-userapi.epik.com
 docs.anthropic.com
 docs.gitlab.com
-docs.gocardless.com
 docs.launchdarkly.com
 docs.nextcloud.com
 docs.redoxengine.com
@@ -2486,7 +2479,6 @@ gateway.geneva-staging.com
 gateway.reddit.com
 gateway.superhuman.com
 gatoradetrainingcenter.nba.com
-gc4x-api-sandbox.gocardless.com
 geneva-staging.chat
 geofilters.snapchat.com
 getorigen.com
@@ -2643,7 +2635,6 @@ http://ourhouse.underarmour.com/
 http://pay.monashcollege.edu.au/
 http://poe.com
 http://secure-iphone-xml.booking.com/json/
-http://sso-demo.gocardless-staging.io
 http://t.me/wallet
 http://t.me/walt
 http://testnet.bybit.eu
@@ -3304,7 +3295,6 @@ https://github.com/fireblocks/mpc-lib
 https://github.com/freedomofpress/securedrop
 https://github.com/freedomofpress/securedrop-client
 https://github.com/freedomofpress/securedrop-workstation
-https://github.com/gocardless
 https://github.com/immutable/ts-immutable-sdk/tree/main/packages/passport/
 https://github.com/innocraft/
 https://github.com/jitsi
@@ -4367,7 +4357,6 @@ https://nubank.com.mx
 https://nvio.ar/
 https://nvio.mx/
 https://nvoice.usaa.com/
-https://ob-sandbox.gocardless.io
 https://octopus.com
 https://octopus.com/downloads
 https://odesli.co
@@ -5354,7 +5343,6 @@ maine-qa.gleague.nba.com
 maine.gleague.nba.com
 maintenance.logitech.com
 manage-dev.nba.com
-manage-sandbox.gocardless.com
 manage-teams-dev.nba.com
 manage-teams-qa.nba.com
 manage-teams-uat.nba.com
@@ -5599,7 +5587,6 @@ nextcloud/viewer
 nextcloud/workflow_script
 nf-cf.latam-mx.usea1.aws.indriverapp.com
 nf-of-cf.euce1.indriverapp.com
-nft.io
 nha-cf.euce1.indriverapp.com
 nha-gw-cf.euce1.indriverapp.com
 nha-gw-scf.euce1.indriverapp.com
@@ -5628,10 +5615,8 @@ ns2.optusnet.com.au
 numbers.twilio.com
 nummus.robinhood.com
 nycbasketball.nba.com
-oauth-sandbox.gocardless.com
 oauth.deriv.com
 oauth.twilio.com
-ob.gocardless.com
 obs-sensors.iris.acceptance.forescoutcloud.net
 obs-sensors.iris.production.forescoutcloud.net
 ocijlbex1prd.marriott.com
@@ -5699,7 +5684,6 @@ pastela.app
 pata.wnba.com
 patientgpt.pennmedicine.k-test.connect-visit.com
 pay-admin.exodus.io
-pay-sandbox.gocardless.com
 pay.8x8.com
 pay.coupang.com
 pay.exodus.io
@@ -5708,7 +5692,6 @@ pay.tokopediax.com
 pay.tw.coupang.com
 pay.wallet.tg
 paybridge.booking.com
-payer-details-sandbox.gocardless.com
 payment.coupang.com
 payment.coupangpay.com
 payment.pixiv.net
@@ -5740,7 +5723,6 @@ plannerrequest.hyatt.com
 plata.co
 platform.8x8.com
 platform.8x8pilot.com
-platform.enjin.io
 platform.remix.com
 platform.segmentapis.com
 play.google.com/store/apps/details?id=com.crowdstrike.falconmobile
@@ -6547,7 +6529,6 @@ www.geneva-staging.chat
 www.geneva-staging.com
 www.getaroom.com
 www.giving.marriott.com
-www.gocardless.com
 www.goodrx.com
 www.gr.dyson.com
 www.greenhouse.io
@@ -6735,7 +6716,6 @@ x.ai
 x.com
 x.razorpay.com
 xadsacademy.com
-xero-sandbox.gocardless.com
 xtramile.grabpay.com
 yelptop100.com
 you.23andme.com
