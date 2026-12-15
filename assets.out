@@ -541,6 +541,8 @@ Bot Management
 Box Drive
 Box Tools
 Braintree SDK
+Brave Browser Desktop
+Brave websites
 Broken Link
 Browser Isolation
 BuddyPress Core
@@ -705,11 +707,6 @@ FortniteLauncher-Win64-Shipping.exe
 FortniteLauncher-Win64-Shipping_BE.exe
 FortniteLauncher-Win64-Shipping_EAC.exe
 FortniteLauncher.exe
-Freshcaller-iOS-App
-Freshchat-iOS-App
-Freshdesk-iOS-App
-Freshservice-Intune-iOS-App
-Freshservice-iOS-App
 Front for Mac
 Front for Windows
 G Hub
@@ -980,6 +977,8 @@ Ring Smart Lighting Bridge
 Roblox Client
 Roblox Engine
 Roblox Studio
+Rocket Now (Android)
+Rocket Now (iOS)
 Rockstar Games Launcher
 SAP AI Core
 SAP Business Network for Asset Collaboration
@@ -1838,6 +1837,8 @@ com.boozt
 com.boozt.app
 com.boozt.booztlet
 com.booztlet
+com.brave.browser
+com.brave.ios.browser
 com.bumble.app
 com.bumblebff.app
 com.bykea.pk
@@ -1872,11 +1873,6 @@ com.finshell.finance
 com.finshell.wallet
 com.fintech.life
 com.foxnextgames.m3
-com.freshchat.agent.android
-com.freshdesk.helpdesk
-com.freshservice.helpdesk
-com.freshservice.helpdesk.intune
-com.freshworks.freshcaller
 com.frontapp.mobile
 com.genevachat.staging
 com.goodrx
@@ -2190,6 +2186,9 @@ creatormarketplace.tiktok.com
 crm.nextcloud.com
 cruises.priceline.com
 cs.money
+csg-d.rocketnow.co.jp
+csg-m.rocketnow.co.jp
+csg.rocketnow.co.jp
 csmessenger.coupang.com
 ct-frontend.corporatetools.com
 ct-reports.corporatetools.com
@@ -2199,6 +2198,7 @@ ctr.a.exodus.io
 cursor.com
 cursor.sh
 customer-sessions.arkoselabs.com
+customer-web.rocketnow.co.jp
 customerevents.netflix.com
 customers.gitlab.com
 customerupdates.nextcloud.com
@@ -2338,6 +2338,7 @@ download.nextcloud.com
 downloads-global.3cx.com
 downloads.varonis.com
 dr-gw-cf.euce1.indriverapp.com
+drb-projects.com
 dream-dev.wnba.com
 dream-qa.wnba.com
 dream-qa2.wnba.com
@@ -3132,6 +3133,7 @@ https://ebctest.cybersource.com/boarding/v1/templates
 https://ebctest.cybersource.com/bos
 https://ebctest.cybersource.com/casemanagement
 https://ebctest.cybersource.com/cds/
+https://ebctest.cybersource.com/crm
 https://ebctest.cybersource.com/devicemanagement
 https://ebctest.cybersource.com/dmconfigapi
 https://ebctest.cybersource.com/epcapi
@@ -3437,6 +3439,7 @@ https://github.com/worldcoin/orb-relay-messages
 https://github.com/worldcoin/orb-rustzone
 https://github.com/worldcoin/orb-secure-element
 https://github.com/worldcoin/orb-software
+https://github.com/worldfnd/provekit
 https://gitlab.com/gitlab-org/gitaly
 https://gitlab.com/gitlab-org/gitlab
 https://gitlab.com/gitlab-org/gitlab-pages
@@ -5279,6 +5282,7 @@ livenation.me
 ljc-test.coupang.com
 ljc-test.tw.coupang.com
 ljc.coupang.com
+ljc.jp.coupang.com
 ljc.tw.coupang.com
 loanbuilder.com
 lockervision.nba.com
@@ -5362,6 +5366,7 @@ marquee.gs.com
 marrtool.com
 matomo.cloud
 matrix.redditspace.com
+mauth.rocketnow.co.jp
 mauth.tw.coupang.com
 mc.coupang.com
 mc.sendgrid.com
@@ -5399,6 +5404,7 @@ meetmarriottbonvoy.marriott.com
 meliplay.com.ar
 meliplay.com.pe
 meliplay.com.uy
+member.rocketnow.co.jp
 member.tw.coupang.com
 memory.twilio.com
 memphis-dev.gleague.nba.com
@@ -5688,6 +5694,7 @@ pay.8x8.com
 pay.coupang.com
 pay.exodus.io
 pay.ibex.exchange
+pay.rocketnow.co.jp
 pay.tokopediax.com
 pay.tw.coupang.com
 pay.wallet.tg
@@ -5925,6 +5932,7 @@ ripcity.gleague.nba.com
 rise-api.stg.inspectorio.com
 rise.stg.inspectorio.com
 rma.ui.com
+rnhelpcenter.rocketnow.co.jp
 ro.superbet.games
 ro.superbet.sport
 rocketpay.coupang.com
@@ -6591,6 +6599,7 @@ www.priceline.com
 www.quip.com
 www.redoxengine.com
 www.registeredagentsinc.com
+www.rocketnow.co.jp
 www.rockstargames.com
 www.royalarena.dk
 www.s-pankki.fi
@@ -6723,12 +6732,6 @@ your-assigned-subdomain.files.com
 your-assigned-subdomain.hosted-by-files.com
 your-store.myshopify.com
 yourcompany.udemy.com
-yourdomain.freshcaller.com
-yourdomain.freshchat.com
-yourdomain.freshdesk.com
-yourdomain.freshrelease.com
-yourdomain.freshservice.com
-yourdomain.myfreshworks.com
 zelleservice.my.salesforce.com
 zelleservice.my.site.com
 zooplus.net

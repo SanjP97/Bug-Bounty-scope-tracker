@@ -1276,6 +1276,8 @@ Ring Smart Lighting Bridge
 Roblox Client
 Roblox Engine
 Roblox Studio
+Rocket Now (Android)
+Rocket Now (iOS)
 Rockstar Games Launcher
 SAP AI Core
 SAP Business Network for Asset Collaboration
@@ -2805,6 +2807,9 @@ crm.na1.insightly.com
 crm.nextcloud.com
 cruises.priceline.com
 cs.money
+csg-d.rocketnow.co.jp
+csg-m.rocketnow.co.jp
+csg.rocketnow.co.jp
 csmessenger.coupang.com
 csp-pci.prod.codebig2.net
 ct-frontend.corporatetools.com
@@ -2816,6 +2821,7 @@ cursor.com
 cursor.sh
 custody.coinbase.com
 customer-sessions.arkoselabs.com
+customer-web.rocketnow.co.jp
 customerevents.netflix.com
 customers.gitlab.com
 customerupdates.nextcloud.com
@@ -2975,6 +2981,7 @@ download.nextcloud.com
 downloads-global.3cx.com
 downloads.varonis.com
 dr-gw-cf.euce1.indriverapp.com
+drb-projects.com
 dream-dev.wnba.com
 dream-qa.wnba.com
 dream-qa2.wnba.com
@@ -4018,6 +4025,7 @@ https://ebctest.cybersource.com/boarding/v1/templates
 https://ebctest.cybersource.com/bos
 https://ebctest.cybersource.com/casemanagement
 https://ebctest.cybersource.com/cds/
+https://ebctest.cybersource.com/crm
 https://ebctest.cybersource.com/devicemanagement
 https://ebctest.cybersource.com/dmconfigapi
 https://ebctest.cybersource.com/epcapi
@@ -4442,6 +4450,7 @@ https://github.com/worldcoin/orb-relay-messages
 https://github.com/worldcoin/orb-rustzone
 https://github.com/worldcoin/orb-secure-element
 https://github.com/worldcoin/orb-software
+https://github.com/worldfnd/provekit
 https://gitlab.com/gitlab-org/gitaly
 https://gitlab.com/gitlab-org/gitlab
 https://gitlab.com/gitlab-org/gitlab-pages
@@ -6969,6 +6978,7 @@ livenation.me
 ljc-test.coupang.com
 ljc-test.tw.coupang.com
 ljc.coupang.com
+ljc.jp.coupang.com
 ljc.tw.coupang.com
 loanbuilder.com
 localizestaging.com
@@ -7074,6 +7084,7 @@ marriottfranchisetransactions.marriott.com
 marrtool.com
 matomo.cloud
 matrix.redditspace.com
+mauth.rocketnow.co.jp
 mauth.tw.coupang.com
 mc.coupang.com
 mc.sendgrid.com
@@ -7135,6 +7146,7 @@ meetmarriottbonvoy.marriott.com
 meliplay.com.ar
 meliplay.com.pe
 meliplay.com.uy
+member.rocketnow.co.jp
 member.tw.coupang.com
 memory.twilio.com
 memphis-dev.gleague.nba.com
@@ -7474,6 +7486,7 @@ pay.8x8.com
 pay.coupang.com
 pay.exodus.io
 pay.ibex.exchange
+pay.rocketnow.co.jp
 pay.tokopediax.com
 pay.tw.coupang.com
 pay.wallet.tg
@@ -7753,6 +7766,7 @@ ripcity.gleague.nba.com
 rise-api.stg.inspectorio.com
 rise.stg.inspectorio.com
 rma.ui.com
+rnhelpcenter.rocketnow.co.jp
 ro.superbet.games
 ro.superbet.sport
 rocketpay.coupang.com
@@ -8564,6 +8578,7 @@ www.recordedfuture.com
 www.redoxengine.com
 www.registeredagentsinc.com
 www.ritzcarlton.com/
+www.rocketnow.co.jp
 www.rockstargames.com
 www.royalarena.dk
 www.s-kaupat.fi
