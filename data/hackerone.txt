@@ -2877,17 +2877,6 @@ www.s-pankki.fi
 com.yahoo.mobile.client.android.flickr
 modefestival.com
 www.whatismode.com
-737216887
-https://github.com/innocraft/
-https://github.com/matomo-org
-https://github.com/matomo-org/developer-documentation
-https://github.com/matomo-org/docker
-https://github.com/matomo-org/matomo
-https://github.com/matomo-org/tracker-proxy
-https://plugins.matomo.org/developer/innocraft
-https://plugins.matomo.org/developer/matomo-org
-matomo.cloud
-org.piwik.mobile2
 1018340690
 1294578643
 1456293789
@@ -3168,6 +3157,7 @@ web.crypto.com
 com.goodrx
 com.goodrx.iphone
 www.goodrx.com
+www.scriptdrop.co
 https://github.com/nodejs/node
 api.ort-one-pingone.com
 apps.ort-one-pingone.com
@@ -3817,6 +3807,10 @@ manage.grab.co
 ovo.id
 p.grabtaxi.com
 xtramile.grabpay.com
+6504192460
+coinmate.io
+https://coinmate.io/api
+io.coinmate.app.android
 authentication.clearme.com
 clearme.atlassian.net
 clearme.com
