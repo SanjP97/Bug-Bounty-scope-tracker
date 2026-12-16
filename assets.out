@@ -572,15 +572,6 @@ ChatGPT Desktop
 Chime
 China Network
 Circle Cameras
-Cisco Campus Gateways
-Cisco Catalyst 9200L Series Switches (Cloud-Managed)
-Cisco Meraki Dashboard Mobile Application (iOS and Android)
-Cisco Meraki MG Fixed Wireless Access Devices
-Cisco Meraki MR Access Points
-Cisco Meraki MS Switches
-Cisco Meraki MV Smart Cameras
-Cisco Meraki MX & Z Series Security Appliances (Including vMX)
-Cisco Meraki Systems Manager
 Citrix End Point Analysis (EPA) client for Linux
 Citrix End Point Analysis (EPA) client for Windows
 Citrix Secure Access client for Android
@@ -2702,7 +2693,6 @@ https://api-iam.intercom.io
 https://api-next.flatmates.com.au
 https://api-portal.originzero.com.au
 https://api-prod.retailsso.com
-https://api-ws.thefork.com
 https://api.20min.ch/
 https://api.aiven.io/login
 https://api.bitpanda.com
@@ -2738,8 +2728,6 @@ https://api.rx.originenergy.com.au/v1/lpg/graphql
 https://api.shop.ua.com/graphql
 https://api.simnext.bullish-test.com
 https://api.t-mobile.com
-https://api.thefork.com
-https://api.thefork.io
 https://api.thetradedesk.com
 https://api.thousandeyes.com/
 https://api.tripadvisor.com
@@ -2788,8 +2776,6 @@ https://apps.apple.com/app/chia-signer/id6504493785
 https://apps.apple.com/app/id1216446440
 https://apps.apple.com/app/id1635031432
 https://apps.apple.com/app/mall-of-the-emirates-moe/id1449578693
-https://apps.apple.com/app/thefork-manager-neo/id1295795281
-https://apps.apple.com/app/thefork-restaurants-bookings/id424850908
 https://apps.apple.com/at/developer/stadt-wien/id858505368
 https://apps.apple.com/au/app/certsy/id1617796159
 https://apps.apple.com/au/app/jora-jobs-job-search-work/id917565665
@@ -2957,7 +2943,6 @@ https://blog.bitpanda.com/en
 https://blog.etsy.com
 https://blog.lastpass.com
 https://blog.myfitnesspal.com
-https://blog.thefork.com/
 https://blog.verisign.com
 https://bolt.eu/
 https://booking.mgm.mo/
@@ -3415,7 +3400,6 @@ https://github.com/vercel
 https://github.com/vercel-labs/agent-skills
 https://github.com/vercel-labs/skills
 https://github.com/vercel/ai
-https://github.com/vercel/async-sema
 https://github.com/vercel/chat
 https://github.com/vercel/eve
 https://github.com/vercel/flags
@@ -3564,12 +3548,10 @@ https://login.bitpanda.com
 https://login.medscape.com
 https://login.neogov.com
 https://lp.lime.bike/
-https://m.thefork.com
 https://maf-holding-prod.apigee.net
 https://maf-properties-prod.apigee.net
 https://manage.cic-bug-bounty.auth0app.com/
 https://manage.statuspage.io
-https://manager.thefork.com
 https://manager.trial.lsk.lightspeed.app/
 https://mapi-a.usaa.com
 https://mapi.usaa.com/
@@ -4416,7 +4398,6 @@ https://passport.immutable.com/
 https://pay.payzippy.com
 https://pay.unity.com
 https://payment-connectors.vendhq.com/
-https://payment.lafourchette.com
 https://payments.myntra.com
 https://pentest-app.onetrust.com/
 https://peopleview.naspers.com
@@ -4477,8 +4458,6 @@ https://play.google.com/store/apps/details?id=com.irobot.home.prime
 https://play.google.com/store/apps/details?id=com.jora.android&hl=en_US	
 https://play.google.com/store/apps/details?id=com.keepersecurity.chat&hl=en_US&gl=US
 https://play.google.com/store/apps/details?id=com.kubi.kucoin
-https://play.google.com/store/apps/details?id=com.lafourchette.lafourchette
-https://play.google.com/store/apps/details?id=com.lafourchette.tfm3
 https://play.google.com/store/apps/details?id=com.lastpass.authenticator&hl=en_US&gl=US
 https://play.google.com/store/apps/details?id=com.lastpass.lpandroid
 https://play.google.com/store/apps/details?id=com.lime.supply&hl=en_US
@@ -4609,7 +4588,6 @@ https://secure-test.six-swiss-exchange.com/
 https://secure.cuehit.net
 https://secure.neogov.com
 https://secure.newegg.com
-https://secure.thefork.com
 https://securemail.usaa.com
 https://securesignin.neogov.com
 https://securesignin.powerdms.com/
@@ -4798,7 +4776,6 @@ https://webmail.optusnet.com.au/
 https://webmail.usaa.com
 https://webrtc.8x8.com/
 https://wibi.wien.gv.at/
-https://widget.thefork.com
 https://wien.at
 https://wiki.atom-lens.com
 https://wise-sandbox.com/
@@ -5001,7 +4978,6 @@ https://www.proptrack.com.au
 https://www.realcommercial.com.au/
 https://www.recordedfuture.com
 https://www.remove.bg
-https://www.restaurant-information.com
 https://www.riskrecon.com
 https://www.sdx.com/
 https://www.sharerewards.com/
@@ -5019,8 +4995,6 @@ https://www.sourcetreeapp.com/
 https://www.tagesanzeiger.ch
 https://www.tdfitloan.com/#!/
 https://www.thecurrent.com
-https://www.thefork.com
-https://www.theforkmanager.com
 https://www.thetradedesk.com
 https://www.thousandeyes.com/
 https://www.thuisbezorgd.nl/
