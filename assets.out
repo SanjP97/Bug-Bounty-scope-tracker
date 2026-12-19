@@ -370,7 +370,6 @@
 6670203019
 6670536058
 6740879082
-6741442288
 674258465
 719525810
 740514933
@@ -540,8 +539,6 @@ Bot Management
 Box Drive
 Box Tools
 Braintree SDK
-Brave Browser Desktop
-Brave websites
 Broken Link
 Browser Isolation
 BuddyPress Core
@@ -1825,8 +1822,6 @@ com.boozt
 com.boozt.app
 com.boozt.booztlet
 com.booztlet
-com.brave.browser
-com.brave.ios.browser
 com.bumble.app
 com.bumblebff.app
 com.bykea.pk
@@ -2837,7 +2832,6 @@ https://apps.apple.com/us/app/ecwid-ecommerce/id626731456
 https://apps.apple.com/us/app/exodus-crypto-bitcoin-wallet/id1414384820
 https://apps.apple.com/us/app/fishbowl-professional-network/id1005070636
 https://apps.apple.com/us/app/glassdoor-jobs-careers/id589698942
-https://apps.apple.com/us/app/hhc-24-7/id6741442288
 https://apps.apple.com/us/app/indeed-connect-for-employers/id6443822731
 https://apps.apple.com/us/app/indeed-job-search/id309735670
 https://apps.apple.com/us/app/jira-cloud-by-atlassian/id1006972087
@@ -5644,7 +5638,6 @@ openidconnect.net
 opposhop.cn
 ops.lime.bike
 ops.wolt.com
-org.hartfordhealthcare.hhc247
 org.toshi
 org.toshi.distribution
 org.vom8x8.sipua
@@ -5683,7 +5676,6 @@ passport.larksuite.com
 passwordchallenge.marriott.com
 pastela.app
 pata.wnba.com
-patientgpt.pennmedicine.k-test.connect-visit.com
 pay-admin.exodus.io
 pay.8x8.com
 pay.coupang.com
@@ -5712,7 +5704,6 @@ pc-gw-scf.sa.apse1.aws.indriverapp.com
 pdfroster-dev.nba.com
 pdfroster-qa.nba.com
 pdfroster.nba.com
-pennmedicine.k-test.connect-visit.com
 people.plata.team
 peopleanalyticsportal.nba.com
 pf-gw-cf.euce1.indriverapp.com
