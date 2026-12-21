@@ -539,6 +539,8 @@ Bot Management
 Box Drive
 Box Tools
 Braintree SDK
+Brave Browser Desktop
+Brave websites
 Broken Link
 Browser Isolation
 BuddyPress Core
@@ -760,8 +762,6 @@ K9
 K9Pro
 K9s
 Kindle E-Reader
-Klarna Android App (com.myklarnamobile)
-Klarna iOS App (com.klarna.app)
 Klaviyo AWS/S3 Assets
 Klaviyo Infrascucture - 50.150.76.0/30
 Klaviyo Infrastructure - 12.109.179.242/32
@@ -838,7 +838,6 @@ Main corporate site
 Managed OpenClaw
 Managed Property Assets
 Megaphone
-Merchant Portal
 Mi Band
 Mi Electric Scooter 
 Mi Home Webcam 
@@ -1429,7 +1428,6 @@ app.geneva-staging.chat
 app.geneva-staging.com
 app.greenhouse.io
 app.interseller.io
-app.klarna.com
 app.koho.ca
 app.krisp.ai
 app.larksuite.com
@@ -1822,6 +1820,8 @@ com.boozt
 com.boozt.app
 com.boozt.booztlet
 com.booztlet
+com.brave.browser
+com.brave.ios.browser
 com.bumble.app
 com.bumblebff.app
 com.bykea.pk
@@ -3003,6 +3003,7 @@ https://cloud.unity.com
 https://cloudinary.com/console
 https://cms.adx.opera.com
 https://cms.mobile.monash/ 
+https://cmsnationaltrainingprogram.cms.gov/
 https://coinmate.io/api
 https://collabora.stg.inspectorio.com
 https://collections.monash.edu/
@@ -3045,6 +3046,7 @@ https://crypto.com/exchange
 https://crypto.com/nft
 https://crypto.com/price
 https://cryptowallet.opera-api.com
+https://csscoperations.com/
 https://cstg-integ.uidapi.com
 https://customerportal.winconnect.com.au/login
 https://customers.us1.fga.dev/
@@ -3179,6 +3181,8 @@ https://etherscan.io/address/0xD76f5Faf6888e24D9F04Bf92a0c8B921FE4390e0
 https://etherscan.io/address/0xdcC340132740AD57E9Fc90C9BD08B00dBbc87986
 https://etherscan.io/token/0xfe18ae03741a5b84e39c295ac9c856ed7991c38e
 https://etsypayments.com
+https://eua.cms.gov/
+https://eua.cms.gov/efi
 https://evigilation.monash.edu
 https://example-jssdk-integ.uidapi.com
 https://example-srvonly-integ.uidapi.com
@@ -3458,6 +3462,7 @@ https://identity.bugcrowd.com/
 https://identity.majidalfuttaim.com
 https://identity.monash.edu
 https://identity.monash.edu/
+https://idm.cms.gov/
 https://imply-pivot.blis.com
 https://imply-pivot.test.blis.com
 https://imply.blis.com
@@ -4556,6 +4561,7 @@ https://property.com.au
 https://pt-runner.app.ridewithvia.com
 https://pyszne.pl
 https://qnrs.vintedgo.com
+https://qpp.cms.gov
 https://rc.fstr.rocks
 https://rc.wmaudience.com
 https://redash-staging.getmoneytree.com/
@@ -4886,6 +4892,7 @@ https://www.hostgator.com.br/
 https://www.hostgator.com/
 https://www.ifood.com.br
 https://www.imperva.com
+https://www.insurekidsnow.gov/
 https://www.intercom.com/
 https://www.internetbrands.com
 https://www.just-eat.co.uk
@@ -5277,22 +5284,14 @@ lockervisionteam.nba.com
 logilife.logitech.com
 login-4ngbets.us.betfair.com
 login-4njbets.us.betfair.com
-login-dev.nba.com
-login-dev.wnba.com
-login-qa.nba.com
-login-qa.wnba.com
-login-uat.nba.com
-login-uat.wnba.com
 login.coupang.com
 login.databricks.com
 login.exodus.com
 login.koho.ca
-login.nba.com
 login.playcanvas.com
 login.rei.com
 login.remitly.com
 login.starbucks.co.jp
-login.wnba.com
 login.www.vaxvacationaccess.com
 logiq.logitech.io
 logistica.redelcom.cl
