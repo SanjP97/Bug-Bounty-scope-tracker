@@ -818,6 +818,7 @@ Password Sync for macOS
 PayPal SDK
 Peephole Cam
 Penny
+Ping Identity Docker Images
 PlayStation 4
 PlayStation 5
 Playground
@@ -917,7 +918,6 @@ Skyscanner Android App
 Skyscanner Android app
 Skyscanner iOS App
 Skyscanner iOS app
-Slack Desktop Application
 Smart Contract: Solana - EQYRmLmkE7G7a2WQyojwrXg4SeguypCdnbm3ecncizsd
 Smart Contract: Solana mainnet - xoUSDq85Rjsb6SbUwJyreFgeWQvxdkT7R3c3g7s6p5Y
 Software Supply Chain
@@ -1291,7 +1291,6 @@ api.services.simplisafe.com (App Endpoints)
 api.services.simplisafe.com (HSP Endpoints)
 api.simplisafe.com (App Endpoints)
 api.simplisafe.com (HSP Endpoints)
-api.slack.com
 api.smtp2go.com
 api.sorare.com
 api.spotify.com
@@ -1347,7 +1346,6 @@ app.rewire.to
 app.segment.com
 app.sendgrid.com
 app.simple-reports.com/demo
-app.slack.com
 app.smtp2go.com
 app.snapchat.com
 app.starbucks.com
@@ -1654,7 +1652,6 @@ com.3mosquitos.MercadoLibre
 com.Hyatt
 com.Seriously.BestFiends
 com.Seriously.Phoenix
-com.Slack
 com.abercrombie.abercrombie
 com.abercrombie.hollister
 com.acronis.abc
@@ -1898,7 +1895,6 @@ com.security.BatteryCam
 com.shopai.apps
 com.skypicker.Skypicker
 com.skypicker.main
-com.slack.slackmdm
 com.snapchat.android
 com.spotify.client
 com.spotify.kids
@@ -1918,7 +1914,6 @@ com.syfe
 com.tiktok.tv
 com.tiktokshop.seller
 com.tinder
-com.tinyspeck.chatlyio
 com.toyopagroup.picaboo
 com.trendyol.go
 com.trendyol.milla.android
@@ -2234,7 +2229,6 @@ ebsext.oft.hyatt.com
 ec2-redirect-west.nba.com
 ec2redirect-west.nba.com
 ecommerce.hostinger.com
-edgeapi.slack.com
 editionhotels.com
 education.github.com
 eero Devices
@@ -2745,7 +2739,6 @@ https://apps.apple.com/us/app/opensea-nft-marketplace/id1582861796
 https://apps.apple.com/us/app/opera-ai-browser-with-vpn/id1411869974
 https://apps.apple.com/us/app/pinterest/id429047995
 https://apps.apple.com/us/app/pulse-for-booking-com-partners/id992795726
-https://apps.apple.com/us/app/quip-docs-chat-sheets/id647922896
 https://apps.apple.com/us/app/recorded-future/id1435597894
 https://apps.apple.com/us/app/roomba-home/id6504274697
 https://apps.apple.com/us/app/salt-work-and-get-rewarded/id1668462142
@@ -3278,7 +3271,6 @@ https://github.com/plaid/react-native-plaid-link-sdk
 https://github.com/plaid/react-plaid-link
 https://github.com/roundcube/roundcubemail
 https://github.com/ruby/ruby
-https://github.com/slackhq/nebula
 https://github.com/smartcontractkit/chainlink
 https://github.com/smartcontractkit/chainlink-evm/tree/develop/contracts
 https://github.com/smartcontractkit/chainlink-solana/tree/develop/contracts
@@ -4460,7 +4452,6 @@ https://s.usaa.com/
 https://s1.utv.usaa.com
 https://s2.utv.usaa.com
 https://safe.heytap.com/
-https://salesforce.quip.com/blog/desktop
 https://sandbox-api.fireblocks.io
 https://sandbox.vintedgo.com
 https://sb-console-api.fireblocks.io
@@ -5929,12 +5920,6 @@ sky-dev.wnba.com
 sky-qa.wnba.com
 sky-qa2.wnba.com
 sky.wnba.com
-slack-imgs.com
-slack-redir.net
-slack-status.com
-slack.com
-slackatwork.com
-slackb.com
 smarttrader.deriv.com
 smetrics.marriott.com
 smtp.sendgrid.net
@@ -5954,7 +5939,6 @@ soundcore/id1331876603
 southbay-dev.gleague.nba.com
 southbay-qa.gleague.nba.com
 southbay.gleague.nba.com
-spaces.pm
 spacexsi.com
 spark.fareharbor.com
 sparks-dev.wnba.com
@@ -6471,7 +6455,6 @@ www.practicalbusinessskills.org
 www.practicalmoneyskills.com
 www.practicalmoneyskills.org
 www.priceline.com
-www.quip.com
 www.redoxengine.com
 www.registeredagentsinc.com
 www.rocketnow.co.jp
