@@ -33,7 +33,6 @@
 1276296103
 1293674041
 1294578643
-1324809509
 1343620481
 1351179184
 140.95.0.0/16
@@ -89,9 +88,7 @@
 153.46.34.0/23
 153.46.48.0/22
 153.46.96.0/20
-1532153219
 1541949985
-1552455423
 1565428192
 1579372261
 1589071345
@@ -99,7 +96,6 @@
 1592204907
 1634080733
 1641486558
-1659883691
 167.187.0.0/16
 174.44.253.152/29
 185.210.32.0/22
@@ -211,9 +207,7 @@
 64.84.60.0/24
 641062073
 6444040977
-6444868926
 6449737830
-6452192521
 645949180
 6462308655
 6464473474
@@ -581,7 +575,6 @@ Games Tier 2
 Games Tier 3
 Gardener
 Gateway
-Git Repositories (b2-sdk-java & B2 Command Line Tool)
 GitHub CLI
 GitHub CSP
 GitHub Desktop
@@ -698,8 +691,6 @@ MFA Integrations
 MIUI OS for Xiaomi Phone
 Mac OS Executable
 Mac OS Executable: Download here https://www.larksuite.com/download
-Mac Personal Backup Clients
-Mac Restore Downloaders
 Magic Firewall
 Magic Transit
 Magic WAN
@@ -1070,8 +1061,6 @@ Wickr Pro iOS
 Wickr Pro/Wickr Me (all related technical components) (up to)
 Windows OS Executable
 Windows OS Executable: Download here https://www.larksuite.com/download
-Windows Personal Backup Clients
-Windows Restore Downloaders
 Wonder
 WooCommerce
 WordPress Core
@@ -1176,7 +1165,6 @@ allstar-dev.nba.com
 alpha.kc.epik.com
 alpha2.kc.epik.com
 alternativa.film
-amazon.speech.sim
 amazonpayinsurance.in
 amp-nba-dev.nba.com
 amp-nba-stage.nba.com
@@ -1665,18 +1653,14 @@ com.amazon.amazonvideo.livingroom
 com.amazon.astro
 com.amazon.avod.thirdpartyclient
 com.amazon.clouddrive.photos
-com.amazon.dee.alexaonwearos
 com.amazon.dee.app
 com.amazon.enterprise.access.android
 com.amazon.firetv.recast.blaster.aosp
 com.amazon.flex.rabbit
 com.amazon.helix.prod
-com.amazon.ihm.candycane
-com.amazon.imdb.tv.mobile.app
 com.amazon.kindle
 com.amazon.mShop.android.business.shopping
 com.amazon.mShop.android.shopping
-com.amazon.minitv.android.app
 com.amazon.mp3
 com.amazon.mp3.automotiveOS
 com.amazon.music.tv
@@ -1688,12 +1672,9 @@ com.amazon.sft.rangoli.seller.app
 com.amazon.shopperpanel.android.mobile.app
 com.amazon.storm.lightning.client.aosp
 com.amazon.swa.mobileapp
-com.amazon.tahoe.freetime
 com.amazon.tahoe.grownups
 com.amazon.tails
 com.amazon.technician.android
-com.amazon.vendormobile.android
-com.amazon.vendormobile.india.android
 com.amazon.warhol.android
 com.amazon.ziggy.android
 com.anchorfminc.Anchor
@@ -1802,7 +1783,6 @@ com.heytap.xgame
 com.hilton.android.hhonors
 com.hotornot.app
 com.hypr.one
-com.imdbtv.livingroom
 com.immediasemi.android.blink
 com.instacart.client
 com.jellybtn.boardkings
@@ -1816,7 +1796,6 @@ com.kitkagames.fallbuddies
 com.konylabs.capitalone
 com.larksuite.suite
 com.linkedin.android
-com.localqueen
 com.logitech.circle
 com.logitech.logue
 com.logitech.ueboom
@@ -2696,7 +2675,6 @@ https://apps.apple.com/us/app/%E5%B1%A5%E6%AD%B4%E6%9B%B8%E4%BD%9C%E6%88%90-%E3%
 https://apps.apple.com/us/app/3cx/id992045982
 https://apps.apple.com/us/app/asana-mobile/id489969512
 https://apps.apple.com/us/app/auth0-guardian/id1093447833
-https://apps.apple.com/us/app/backblaze/id628638330
 https://apps.apple.com/us/app/belong-by-maf/id6443736108
 https://apps.apple.com/us/app/bitgo-verify/id1608937235
 https://apps.apple.com/us/app/bitgo/id6739010408
@@ -2801,7 +2779,6 @@ https://b2bapi-a.usaa.com
 https://b2bapi.usaa.com
 https://b2blsapi-a.usaa.com
 https://b2blsapi.usaa.com
-https://backblaze.com
 https://backend.ibotta.com/
 https://badger.it.vinted.com
 https://basescan.org/address/0xf469eC9dEBf7F0adEBA4d1Db2FF5c70707bEeB30
@@ -4312,7 +4289,6 @@ https://play.google.com/store/apps/details?id=com.atlassian.android.jira.core&hl
 https://play.google.com/store/apps/details?id=com.atlassian.confluence.server
 https://play.google.com/store/apps/details?id=com.atlassian.jira.server&hl=en_US&gl=US
 https://play.google.com/store/apps/details?id=com.auth0.guardian&hl=en_US&gl=US
-https://play.google.com/store/apps/details?id=com.backblaze.android&hl=en_US&gl=US
 https://play.google.com/store/apps/details?id=com.belongi.citycenter&hl=en_IN
 https://play.google.com/store/apps/details?id=com.belongi.moe
 https://play.google.com/store/apps/details?id=com.bitgo.mobileapp
