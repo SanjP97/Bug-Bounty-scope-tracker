@@ -575,6 +575,7 @@ Games Tier 2
 Games Tier 3
 Gardener
 Gateway
+Git Repositories (b2-sdk-java & B2 Command Line Tool)
 GitHub CLI
 GitHub CSP
 GitHub Desktop
@@ -691,6 +692,8 @@ MFA Integrations
 MIUI OS for Xiaomi Phone
 Mac OS Executable
 Mac OS Executable: Download here https://www.larksuite.com/download
+Mac Personal Backup Clients
+Mac Restore Downloaders
 Magic Firewall
 Magic Transit
 Magic WAN
@@ -1061,6 +1064,8 @@ Wickr Pro iOS
 Wickr Pro/Wickr Me (all related technical components) (up to)
 Windows OS Executable
 Windows OS Executable: Download here https://www.larksuite.com/download
+Windows Personal Backup Clients
+Windows Restore Downloaders
 Wonder
 WooCommerce
 WordPress Core
@@ -1259,7 +1264,6 @@ api.nba.com
 api.neon.opera.com/neon/pub
 api.neon.opera.com/neon/store
 api.neon.opera.com/pub
-api.omise.co
 api.ort-one-pingone.com
 api.paybox.sh
 api.privy.io
@@ -2092,7 +2096,6 @@ d-you Wallet iOS Test
 dash.cloudflare.com
 dashboard.doppler.com
 dashboard.mergify.com
-dashboard.omise.co
 dashboard.plaid.com
 dashboard.privy.io
 dashboard.qa.ai.8x8.com
@@ -2675,6 +2678,7 @@ https://apps.apple.com/us/app/%E5%B1%A5%E6%AD%B4%E6%9B%B8%E4%BD%9C%E6%88%90-%E3%
 https://apps.apple.com/us/app/3cx/id992045982
 https://apps.apple.com/us/app/asana-mobile/id489969512
 https://apps.apple.com/us/app/auth0-guardian/id1093447833
+https://apps.apple.com/us/app/backblaze/id628638330
 https://apps.apple.com/us/app/belong-by-maf/id6443736108
 https://apps.apple.com/us/app/bitgo-verify/id1608937235
 https://apps.apple.com/us/app/bitgo/id6739010408
@@ -2779,6 +2783,7 @@ https://b2bapi-a.usaa.com
 https://b2bapi.usaa.com
 https://b2blsapi-a.usaa.com
 https://b2blsapi.usaa.com
+https://backblaze.com
 https://backend.ibotta.com/
 https://badger.it.vinted.com
 https://basescan.org/address/0xf469eC9dEBf7F0adEBA4d1Db2FF5c70707bEeB30
@@ -4289,6 +4294,7 @@ https://play.google.com/store/apps/details?id=com.atlassian.android.jira.core&hl
 https://play.google.com/store/apps/details?id=com.atlassian.confluence.server
 https://play.google.com/store/apps/details?id=com.atlassian.jira.server&hl=en_US&gl=US
 https://play.google.com/store/apps/details?id=com.auth0.guardian&hl=en_US&gl=US
+https://play.google.com/store/apps/details?id=com.backblaze.android&hl=en_US&gl=US
 https://play.google.com/store/apps/details?id=com.belongi.citycenter&hl=en_IN
 https://play.google.com/store/apps/details?id=com.belongi.moe
 https://play.google.com/store/apps/details?id=com.bitgo.mobileapp
@@ -5448,7 +5454,6 @@ ocijlbex1prd.marriott.com
 official-dev.nba.com
 official-qa.nba.com
 official.nba.com
-offsite.omise.co
 og.com
 oklahomacity-dev.gleague.nba.com
 oklahomacity-qa.gleague.nba.com
@@ -6155,7 +6160,6 @@ valley-qa.gleague.nba.com
 valley.gleague.nba.com
 vap.8x8.com
 vasdemos.visa.com
-vault.omise.co
 vault2.faraday.ai
 vcc-ce.8x8.com
 vercel.app
@@ -6417,10 +6421,8 @@ www.momondo.com
 www.mundi.com.br
 www.nba.com
 www.netflix.com
-www.omise.co
 www.onlineaccount.net
 www.onthewaterfrontfestival.com
-www.opn.ooo
 www.pangleglobal.com
 www.pixiv.net
 www.playstation.com
