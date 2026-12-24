@@ -253,7 +253,6 @@
 982922982
 983980808
 988788863
-993135524
 9nqwjwnqjj5n
 9wzdncrfj3mb
 <locale>.trip.com
@@ -387,8 +386,6 @@ Bot Management
 Box Drive
 Box Tools
 Braintree SDK
-Brave Browser Desktop
-Brave websites
 Broken Link
 Browser Isolation
 BuddyPress Core
@@ -492,7 +489,6 @@ Dia on Windows
 Direct Contracts
 Discovered Leaked Credentials
 Drivers
-Dyson Connected Products (IoT Hardware)
 EOS C# SDK
 Echo Family Devices
 EdgeMAX
@@ -588,7 +584,6 @@ GitHub Spark
 GitHub for mobile
 GitLab for Jira Cloud
 Github Repositories or other public artifacts owned by makenotion
-Github findings
 Global Payouts
 GlotPress
 Grammarly Browser Extensions
@@ -797,7 +792,6 @@ Other Amazon Retail Mobile Apps (Please only actively test explicitly stated sco
 Other Amazon Retail Sites (Please only actively test explicitly stated scope)
 Other Asset (Campaigns)
 Other Assets
-Other Dyson Assets
 Other Hardware Assets
 Other HubSpot-owned (sub)domains not listed as Out of Scope
 Other Logitech Desktop and Mobile Application
@@ -1212,27 +1206,10 @@ api.deriv.com
 api.dicey.com
 api.direct.playstation.com
 api.doppler.com
-api.dyson.at
-api.dyson.be
-api.dyson.ch
-api.dyson.co.uk
-api.dyson.com
-api.dyson.de
-api.dyson.dk
-api.dyson.es
-api.dyson.fr
-api.dyson.ie
-api.dyson.it
-api.dyson.nl
-api.dyson.no
-api.dyson.pt
-api.dyson.se
-api.dysoncanada.ca
 api.epik.com
 api.evernote.com
 api.excalls.mobi
 api.faraday.ai
-api.fi.dyson.com
 api.figma.com
 api.geneva-staging.com
 api.github.com
@@ -1704,8 +1681,6 @@ com.boozt
 com.boozt.app
 com.boozt.booztlet
 com.booztlet
-com.brave.browser
-com.brave.ios.browser
 com.bumble.app
 com.bumblebff.app
 com.bykea.pk
@@ -1727,7 +1702,6 @@ com.creditkarma.mobile.international
 com.dd.doordash
 com.deribit
 com.dolap.android
-com.dyson.mobile.android
 com.eero.android
 com.einnovation.temu
 com.evernote
@@ -5876,8 +5850,6 @@ shop.app
 shop.com
 shop.coupang.com
 shop.coupangpay.com
-shop.dyson.co.za
-shop.dyson.tw
 shop.judge.me
 shop.tiktok.com
 shop.tw.coupang.com
@@ -6324,48 +6296,9 @@ www.ddfcontent.com
 www.dolap.com
 www.doordash.com
 www.dota2.com
-www.dyson.ae
-www.dyson.at
-www.dyson.be
-www.dyson.ch
-www.dyson.cn
-www.dyson.co.il
-www.dyson.co.jp
-www.dyson.co.kr
-www.dyson.co.nz
-www.dyson.co.th
-www.dyson.co.uk
-www.dyson.com
-www.dyson.com.au
-www.dyson.com.ee
-www.dyson.com.mx
-www.dyson.com.ro
-www.dyson.com.sg
-www.dyson.com.tr
-www.dyson.com.ua
-www.dyson.cz
-www.dyson.de
-www.dyson.dk
-www.dyson.es
-www.dyson.fr
-www.dyson.hk
-www.dyson.hu
-www.dyson.ie
-www.dyson.in
-www.dyson.it
-www.dyson.my
-www.dyson.nl
-www.dyson.no
-www.dyson.pl
-www.dyson.pt
-www.dyson.se
-www.dyson.tw
-www.dyson.vn
-www.dysoncanada.ca
 www.epik.com
 www.evernote.com
 www.fareharbor.com
-www.fi.dyson.com
 www.figma.com
 www.files.com
 www.forescout.com
@@ -6376,7 +6309,6 @@ www.geneva-staging.com
 www.getaroom.com
 www.giving.marriott.com
 www.goodrx.com
-www.gr.dyson.com
 www.greenhouse.io
 www.hackerone.com
 www.hotelscombined.com
@@ -6438,7 +6370,6 @@ www.rocketnow.co.jp
 www.rockstargames.com
 www.royalarena.dk
 www.s-pankki.fi
-www.sa.dyson.com
 www.scriptdrop.co
 www.semrush.com
 www.six-group.com
