@@ -3795,6 +3795,7 @@ https://github.com/basecamp/once-campfire
 https://github.com/basecamp/trix
 https://github.com/basecamp/writebook
 launchpad.37signals.com
+mcp.basecamp.com
 world.hey.com
 Shop Minis
 Shopify Developed Apps

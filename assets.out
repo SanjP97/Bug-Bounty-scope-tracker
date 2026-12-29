@@ -3422,7 +3422,6 @@ https://marketplace.atlassian.com/apps/1211303/workzone-pullrequest-workflow?hos
 https://marketplace.atlassian.com/apps/1211314/three-dimensional-date-gadgets?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1211376/jenkins-integration-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1211376/jenkins-integration-for-jira?hosting=datacenter&tab=overview
-https://marketplace.atlassian.com/apps/1211376/jenkins-integration-for-jira?hosting=server&tab=overview
 https://marketplace.atlassian.com/apps/1211449/auto-unapprove-for-bitbucket-server?hosting=datacenter
 https://marketplace.atlassian.com/apps/1211459/mobility-for-jira-mobile-for-enterprise-teams?hosting=datacenter&tab=overview
 https://marketplace.atlassian.com/apps/1211459/mobility-for-jira-mobile-for-enterprise-teams?hosting=server&tab=overview
@@ -3545,8 +3544,6 @@ https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-me
 https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-metrics?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-metrics?hosting=datacenter
 https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-metrics?hosting=datacenter&tab=overview
-https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-metrics?hosting=server
-https://marketplace.atlassian.com/apps/1216661/actionableagile-for-jira-agile-metrics?hosting=server&tab=overview
 https://marketplace.atlassian.com/apps/1216863/jira-cloud-for-slack-official?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1216979/smart-courses-for-confluence-lms?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1216988/timesheet-tracking-for-jira?hosting=cloud&tab=overview
@@ -3854,7 +3851,6 @@ https://marketplace.atlassian.com/apps/1227558/ai-macros-for-confluence?tab=over
 https://marketplace.atlassian.com/apps/1227559/ai-checklists-for-confluence?tab=overview
 https://marketplace.atlassian.com/apps/1227560/ai-buttons-for-confluence?tab=overview
 https://marketplace.atlassian.com/apps/1227561/ai-images-for-confluence?tab=overview
-https://marketplace.atlassian.com/apps/1227773/klar-issue-refinement-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1227791/jenkins-for-jira-official?hosting=cloud
 https://marketplace.atlassian.com/apps/1227873/teampulse-health-checks-for-jira?tab=overview&hosting=cloud
 https://marketplace.atlassian.com/apps/1227901/application-tunnels?hosting=datacenter
@@ -5176,6 +5172,7 @@ mcdalerts-qa.nba.com
 mcdalerts-uat.nba.com
 mcdalerts.nba.com
 mcp.8x8.com
+mcp.basecamp.com
 mcp.faraday.ai
 mcp.northwestregisteredagent.com
 mcp.staging.airtable.com
