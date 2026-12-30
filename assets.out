@@ -385,6 +385,8 @@ Bot Management
 Box Drive
 Box Tools
 Braintree SDK
+Brave Browser Desktop
+Brave websites
 Broken Link
 Browser Isolation
 BuddyPress Core
@@ -468,7 +470,6 @@ Crypto
 Crypto infrastructure for cold and hot wallets
 Crypto.com Exchange APIs that require an account
 Crypto.com mobile app APIs that require an account
-Customer Connected Domain
 Customer Portal
 DRM (Digital Rights Management) System
 Data Loss Prevention (DLP)
@@ -599,9 +600,6 @@ HYPR Workforce Access.app
 Harmony Remote Software
 Harmony Remotes
 Hilton Franchised Properties
-HubSpot Android Mobile App
-HubSpot Sales Office 365 add-in
-HubSpot iOS Mobile App
 Hyperdrive
 Hypixel Public APIs
 HyprUnlock.exe
@@ -792,7 +790,6 @@ Other Amazon Retail Sites (Please only actively test explicitly stated scope)
 Other Asset (Campaigns)
 Other Assets
 Other Hardware Assets
-Other HubSpot-owned (sub)domains not listed as Out of Scope
 Other Logitech Desktop and Mobile Application
 Other Logitech Hardware/IoT
 Other Semrush Related Asset
@@ -1552,7 +1549,6 @@ chat.corporatetools.com
 chat.eu-east-1.indriverapp.com
 chat.x.com
 chatdate.app
-chatspot.ai
 chaturbate.com
 checkout.coupang.com
 checkout.playstation.com
@@ -1676,6 +1672,8 @@ com.boozt
 com.boozt.app
 com.boozt.booztlet
 com.booztlet
+com.brave.browser
+com.brave.ios.browser
 com.bumble.app
 com.bumblebff.app
 com.bykea.pk
@@ -4884,7 +4882,6 @@ hub-api-sandbox.remitly.io
 hub.myconnect.com.au
 hub.vroid.com
 hub.yoti.com
-hubspot.net
 huddle.nba.com
 humantoken.unico.app
 hungrygowhere.com
